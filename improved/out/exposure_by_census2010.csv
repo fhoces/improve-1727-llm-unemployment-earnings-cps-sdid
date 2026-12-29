@@ -1,0 +1,517 @@
+census2010,n_tasks,n_with_prompt,exposure,title,treated
+0010,49,14,0.2857142857142857,Chief executives,1
+0020,17,4,0.23529411764705882,General and operations managers,1
+0030,30,6,0.2,Legislators,1
+0040,41,20,0.4878048780487805,Advertising and promotions managers,1
+0050,37,17,0.4594594594594595,Marketing and sales managers,1
+0060,19,10,0.5263157894736842,Public relations and fundraising managers,1
+0100,14,1,0.07142857142857142,Administrative services managers,0
+0110,17,7,0.4117647058823529,Computer and information systems managers,1
+0120,43,20,0.46511627906976744,Financial managers,1
+0135,24,9,0.375,Compensation and benefits managers,1
+0136,26,7,0.2692307692307692,Human resources managers,1
+0137,12,4,0.3333333333333333,Training and development managers,1
+0140,130,6,0.046153846153846156,Industrial production managers,0
+0150,17,5,0.29411764705882354,Purchasing managers,1
+0160,88,18,0.20454545454545456,"Transportation, storage, and distribution managers",1
+0205,66,10,0.15151515151515152,"Farmers, ranchers, and other agricultural managers",1
+0220,25,8,0.32,Construction managers,1
+0230,122,34,0.2786885245901639,Education administrators,1
+0300,40,9,0.225,Architectural and engineering managers,1
+0310,28,4,0.14285714285714285,Food service managers,1
+0325,22,4,0.18181818181818182,Funeral service managers,1
+0330,19,1,0.05263157894736842,Gaming managers,0
+0340,24,6,0.25,Lodging managers,1
+0350,18,8,0.4444444444444444,Medical and health services managers,1
+0360,70,19,0.2714285714285714,Natural sciences managers,1
+0400,12,0,0.0,Postmasters and mail superintendents,0
+0410,27,14,0.5185185185185185,"Property, real estate, and community association managers",1
+0420,16,4,0.25,Social and community service managers,1
+0425,23,3,0.13043478260869565,Emergency management directors,1
+0430,217,49,0.22580645161290322,"Managers, all other",1
+0500,13,5,0.38461538461538464,"Agents and business managers of artists, performers, and athletes",1
+0510,12,3,0.25,"Buyers and purchasing agents, farm products",1
+0520,20,5,0.25,"Wholesale and retail buyers, except farm products",1
+0530,19,7,0.3684210526315789,"Purchasing agents, except wholesale, retail, and farm products",1
+0540,36,4,0.1111111111111111,"Claims adjusters, appraisers, examiners, and investigators",0
+0565,121,21,0.17355371900826447,Compliance officers,1
+0600,13,2,0.15384615384615385,Cost estimators,1
+0630,61,19,0.3114754098360656,Human resources workers,1
+0640,24,7,0.2916666666666667,"Compensation, benefits, and job analysis specialists",1
+0650,20,5,0.25,Training and development specialists,1
+0700,82,37,0.45121951219512196,Logisticians,1
+0710,11,8,0.7272727272727273,Management analysts,1
+0725,21,7,0.3333333333333333,"Meeting, convention, and event planners",1
+0726,28,8,0.2857142857142857,Fundraisers,1
+0735,13,10,0.7692307692307693,Market research analysts and marketing specialists,1
+0740,137,57,0.41605839416058393,"Business operations specialists, all other",1
+0800,36,16,0.4444444444444444,Accountants and auditors,1
+0810,36,8,0.2222222222222222,Appraisers and assessors of real estate,1
+0820,13,5,0.38461538461538464,Budget analysts,1
+0830,10,4,0.4,Credit analysts,1
+0840,18,10,0.5555555555555556,Financial analysts,1
+0850,21,10,0.47619047619047616,Personal financial advisors,1
+0860,7,3,0.42857142857142855,Insurance underwriters,1
+0900,17,4,0.23529411764705882,Financial examiners,1
+0910,74,36,0.4864864864864865,Credit counselors and loan officers,1
+0930,26,8,0.3076923076923077,"Tax examiners and collectors, and revenue agents",1
+0940,11,5,0.45454545454545453,Tax preparers,1
+0950,87,39,0.4482758620689655,"Financial specialists, all other",1
+1005,15,7,0.4666666666666667,Computer and information research scientists,1
+1006,38,23,0.6052631578947368,Computer systems analysts,1
+1007,12,7,0.5833333333333334,Information security analysts,1
+1010,15,12,0.8,Computer programmers,1
+1020,34,23,0.6764705882352942,"Software developers, applications and systems software",1
+1030,37,24,0.6486486486486487,Web developers,1
+1050,42,21,0.5,Computer support specialists,1
+1060,18,12,0.6666666666666666,Database administrators,1
+1105,20,10,0.5,Network and computer systems administrators,1
+1106,59,30,0.5084745762711864,Computer network architects,1
+1107,291,152,0.5223367697594502,"Computer occupations, all other",1
+1200,14,6,0.42857142857142855,Actuaries,1
+1210,11,9,0.8181818181818182,Mathematicians,1
+1220,14,10,0.7142857142857143,Operations research analysts,1
+1230,64,38,0.59375,Statisticians,1
+1240,6,3,0.5,Miscellaneous mathematical science occupations,1
+1300,43,15,0.3488372093023256,"Architects, except naval",1
+1310,53,5,0.09433962264150944,"Surveyors, cartographers, and photogrammetrists",0
+1320,18,4,0.2222222222222222,Aerospace engineers,1
+1330,14,2,0.14285714285714285,Agricultural engineers,1
+1340,19,5,0.2631578947368421,Biomedical engineers,1
+1350,12,4,0.3333333333333333,Chemical engineers,1
+1360,43,14,0.32558139534883723,Civil engineers,1
+1400,18,7,0.3888888888888889,Computer hardware engineers,1
+1410,65,19,0.2923076923076923,Electrical and electronics engineers,1
+1420,55,8,0.14545454545454545,Environmental engineers,1
+1430,86,20,0.23255813953488372,"Industrial engineers, including health and safety",1
+1440,30,5,0.16666666666666666,Marine engineers and naval architects,1
+1450,20,2,0.1,Materials engineers,0
+1460,79,13,0.16455696202531644,Mechanical engineers,1
+1500,18,0,0.0,"Mining and geological engineers, including mining safety engineers",0
+1510,20,6,0.3,Nuclear engineers,1
+1520,23,1,0.043478260869565216,Petroleum engineers,0
+1530,260,66,0.25384615384615383,"Engineers, all other",1
+1540,76,17,0.2236842105263158,Drafters,1
+1550,442,90,0.20361990950226244,"Engineering technicians, except drafters",1
+1560,44,0,0.0,Surveying and mapping technicians,0
+1600,49,15,0.30612244897959184,Agricultural and food scientists,1
+1610,139,52,0.37410071942446044,Biological scientists,1
+1640,90,5,0.05555555555555555,Conservation scientists and foresters,0
+1650,28,12,0.42857142857142855,Medical scientists,1
+1700,29,11,0.3793103448275862,Astronomers and physicists,1
+1710,24,5,0.20833333333333334,Atmospheric and space scientists,1
+1720,28,13,0.4642857142857143,Chemists and materials scientists,1
+1740,152,27,0.17763157894736842,Environmental scientists and geoscientists,1
+1760,24,1,0.041666666666666664,"Physical scientists, all other",0
+1800,31,12,0.3870967741935484,Economists,1
+1815,15,9,0.6,Survey researchers,1
+1820,96,41,0.4270833333333333,Psychologists,1
+1830,12,8,0.6666666666666666,Sociologists,1
+1840,19,6,0.3157894736842105,Urban and regional planners,1
+1860,111,62,0.5585585585585585,Miscellaneous social scientists and related workers,1
+1900,41,8,0.1951219512195122,Agricultural and food science technicians,1
+1910,16,4,0.25,Biological technicians,1
+1920,16,7,0.4375,Chemical technicians,1
+1930,38,4,0.10526315789473684,Geological and petroleum technicians,0
+1940,36,4,0.1111111111111111,Nuclear technicians,0
+1950,35,11,0.3142857142857143,Social science research assistants,1
+1965,137,22,0.16058394160583941,"Miscellaneous life, physical, and social science technicians",1
+2000,115,38,0.33043478260869563,Counselors,1
+2010,52,10,0.19230769230769232,Social workers,1
+2015,21,0,0.0,Probation officers and correctional treatment specialists,0
+2016,18,1,0.05555555555555555,Social and human service assistants,0
+2025,45,10,0.2222222222222222,"Miscellaneous community and social service specialists, including health educators and community health workers",1
+2040,21,11,0.5238095238095238,Clergy,1
+2050,19,10,0.5263157894736842,"Directors, religious activities and education",1
+2100,22,9,0.4090909090909091,Lawyers,1
+2105,19,5,0.2631578947368421,Judicial law clerks,1
+2110,53,15,0.2830188679245283,"Judges, magistrates, and other judicial workers",1
+2145,12,3,0.25,Paralegals and legal assistants,1
+2160,28,4,0.14285714285714285,Miscellaneous legal support workers,1
+2200,858,658,0.7668997668997669,Postsecondary teachers,1
+2300,71,21,0.29577464788732394,Preschool and kindergarten teachers,1
+2310,104,49,0.47115384615384615,Elementary and middle school teachers,1
+2320,65,31,0.47692307692307695,Secondary school teachers,1
+2330,175,53,0.3028571428571429,Special education teachers,1
+2340,88,45,0.5113636363636364,Other teachers and instructors,1
+2400,53,20,0.37735849056603776,"Archivists, curators, and museum technicians",1
+2430,36,15,0.4166666666666667,Librarians,1
+2440,34,10,0.29411764705882354,Library technicians,1
+2540,32,9,0.28125,Teacher assistants,1
+2550,75,46,0.6133333333333333,"Other education, training, and library workers",1
+2600,71,31,0.43661971830985913,Artists and related workers,1
+2630,133,33,0.24812030075187969,Designers,1
+2700,19,9,0.47368421052631576,Actors,1
+2710,100,26,0.26,Producers and directors,1
+2720,52,6,0.11538461538461539,"Athletes, coaches, umpires, and related workers",0
+2740,31,4,0.12903225806451613,Dancers and choreographers,1
+2750,68,23,0.3382352941176471,"Musicians, singers, and related workers",1
+2800,35,5,0.14285714285714285,Announcers,1
+2810,35,16,0.45714285714285713,"News analysts, reporters and correspondents",1
+2825,18,12,0.6666666666666666,Public relations specialists,1
+2830,20,8,0.4,Editors,1
+2840,15,9,0.6,Technical writers,1
+2850,28,21,0.75,Writers and authors,1
+2860,17,11,0.6470588235294118,Miscellaneous media and communication workers,1
+2900,87,19,0.21839080459770116,Broadcast and sound engineering technicians and radio operators,1
+2910,29,3,0.10344827586206896,Photographers,0
+2920,49,11,0.22448979591836735,"Television, video, and motion picture camera operators and editors",1
+3000,11,2,0.18181818181818182,Chiropractors,1
+3010,55,8,0.14545454545454545,Dentists,1
+3030,23,8,0.34782608695652173,Dietitians and nutritionists,1
+3040,10,2,0.2,Optometrists,1
+3050,20,6,0.3,Pharmacists,1
+3060,343,65,0.18950437317784258,Physicians and surgeons,1
+3110,28,4,0.14285714285714285,Physician assistants,1
+3120,11,0,0.0,Podiatrists,0
+3140,22,2,0.09090909090909091,Audiologists,0
+3150,37,5,0.13513513513513514,Occupational therapists,1
+3160,24,6,0.25,Physical therapists,1
+3200,22,3,0.13636363636363635,Radiation therapists,1
+3210,65,18,0.27692307692307694,Recreational therapists,1
+3220,22,3,0.13636363636363635,Respiratory therapists,1
+3230,22,3,0.13636363636363635,Speech-language pathologists,1
+3235,25,8,0.32,Exercise physiologists,1
+3250,23,3,0.13043478260869565,Veterinarians,1
+3255,137,31,0.22627737226277372,Registered nurses,1
+3256,24,0,0.0,Nurse anesthetists,0
+3257,20,10,0.5,Nurse midwives,1
+3258,27,10,0.37037037037037035,Nurse practitioners,1
+3260,54,11,0.2037037037037037,"Health diagnosing and treating practitioners, all other",1
+3300,89,14,0.15730337078651685,Clinical laboratory technologists and technicians,1
+3310,17,1,0.058823529411764705,Dental hygienists,0
+3320,108,15,0.1388888888888889,Diagnostic related technologists and technicians,1
+3400,15,1,0.06666666666666667,Emergency medical technicians and paramedics,0
+3420,134,9,0.06716417910447761,Health practitioner support technologists and technicians,0
+3500,23,1,0.043478260869565216,Licensed practical and licensed vocational nurses,0
+3510,20,13,0.65,Medical records and health information technicians,1
+3520,21,0,0.0,"Opticians, dispensing",0
+3535,121,5,0.04132231404958678,Miscellaneous health technologists and technicians,0
+3540,122,18,0.14754098360655737,Other healthcare practitioners and technical occupations,1
+3600,89,5,0.056179775280898875,"Nursing, psychiatric, and home health aides",0
+3610,37,3,0.08108108108108109,Occupational therapy assistants and aides,0
+3620,37,0,0.0,Physical therapist assistants and aides,0
+3630,13,3,0.23076923076923078,Massage therapists,1
+3640,16,2,0.125,Dental assistants,0
+3645,20,3,0.15,Medical assistants,1
+3646,15,6,0.4,Medical transcriptionists,1
+3647,17,2,0.11764705882352941,Pharmacy aides,0
+3648,27,3,0.1111111111111111,Veterinary assistants and laboratory animal caretakers,0
+3649,24,2,0.08333333333333333,Phlebotomists,0
+3655,39,1,0.02564102564102564,"Healthcare support workers, all other, including medical equipment preparers",0
+3700,22,2,0.09090909090909091,First-line supervisors of correctional officers,0
+3710,20,5,0.25,First-line supervisors of police and detectives,1
+3720,54,3,0.05555555555555555,First-line supervisors of fire fighting and prevention workers,0
+3740,49,0,0.0,Firefighters,0
+3750,51,0,0.0,Fire inspectors,0
+3800,39,1,0.02564102564102564,"Bailiffs, correctional officers, and jailers",0
+3820,96,15,0.15625,Detectives and criminal investigators,1
+3830,24,2,0.08333333333333333,Fish and game wardens,0
+3840,23,0,0.0,Parking enforcement workers,0
+3850,35,6,0.17142857142857143,Police and sheriff's patrol officers,1
+3860,11,1,0.09090909090909091,Transit and railroad police,0
+3900,16,0,0.0,Animal control workers,0
+3910,17,4,0.23529411764705882,Private detectives and investigators,1
+3930,17,2,0.11764705882352941,Security guards and gaming surveillance officers,0
+3940,12,1,0.08333333333333333,Crossing guards,0
+3945,26,1,0.038461538461538464,Transportation security screeners,0
+3955,36,4,0.1111111111111111,"Lifeguards and other recreational, and all other protective service workers",0
+4000,21,7,0.3333333333333333,Chefs and head cooks,1
+4010,26,2,0.07692307692307693,First-line supervisors of food preparation and serving workers,0
+4020,76,13,0.17105263157894737,Cooks,1
+4030,30,4,0.13333333333333333,Food preparation workers,1
+4040,20,4,0.2,Bartenders,1
+4050,21,1,0.047619047619047616,"Combined food preparation and serving workers, including fast food",0
+4060,36,2,0.05555555555555555,"Counter attendants, cafeteria, food concession, and coffee shop",0
+4110,25,3,0.12,Waiters and waitresses,0
+4120,14,0,0.0,"Food servers, nonrestaurant",0
+4130,23,0,0.0,Dining room and cafeteria attendants and bartender helpers,0
+4140,13,0,0.0,Dishwashers,0
+4150,22,3,0.13636363636363635,"Hosts and hostesses, restaurant, lounge, and coffee shop",1
+4200,26,7,0.2692307692307692,First-line supervisors of housekeeping and janitorial workers,1
+4210,28,2,0.07142857142857142,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",0
+4220,23,0,0.0,Janitors and building cleaners,0
+4230,28,1,0.03571428571428571,Maids and housekeeping cleaners,0
+4240,15,2,0.13333333333333333,Pest control workers,1
+4250,63,1,0.015873015873015872,Grounds maintenance workers,0
+4300,33,3,0.09090909090909091,First-line supervisors of gaming workers,0
+4320,38,11,0.2894736842105263,First-line supervisors of personal service workers,1
+4340,19,1,0.05263157894736842,Animal trainers,0
+4350,21,1,0.047619047619047616,Nonfarm animal caretakers,0
+4400,42,0,0.0,Gaming services workers,0
+4410,21,0,0.0,Motion picture projectionists,0
+4420,23,2,0.08695652173913043,"Ushers, lobby attendants, and ticket takers",0
+4430,63,5,0.07936507936507936,Miscellaneous entertainment attendants and related workers,0
+4460,51,1,0.0196078431372549,Embalmers and funeral attendants,0
+4465,21,2,0.09523809523809523,"Morticians, undertakers, and funeral directors",0
+4500,20,3,0.15,Barbers,1
+4510,22,3,0.13636363636363635,"Hairdressers, hairstylists, and cosmetologists",1
+4520,61,5,0.08196721311475409,Miscellaneous personal appearance workers,0
+4530,32,2,0.0625,"Baggage porters, bellhops, and concierges",0
+4540,36,6,0.16666666666666666,Tour and travel guides,1
+4600,44,7,0.1590909090909091,Childcare workers,1
+4610,11,1,0.09090909090909091,Personal care aides,0
+4620,44,4,0.09090909090909091,Recreation and fitness workers,0
+4640,30,5,0.16666666666666666,Residential advisors,1
+4700,21,8,0.38095238095238093,First-line supervisors of retail sales workers,1
+4710,18,8,0.4444444444444444,First-line supervisors of non-retail sales workers,1
+4720,40,5,0.125,Cashiers,0
+4740,16,4,0.25,Counter and rental clerks,1
+4750,19,4,0.21052631578947367,Parts salespersons,1
+4760,24,6,0.25,Retail salespersons,1
+4800,20,9,0.45,Advertising sales agents,1
+4810,19,6,0.3157894736842105,Insurance sales agents,1
+4820,49,31,0.6326530612244898,"Securities, commodities, and financial services sales agents",1
+4830,7,4,0.5714285714285714,Travel agents,1
+4840,16,4,0.25,"Sales representatives, services, all other",1
+4850,69,27,0.391304347826087,"Sales representatives, wholesale and manufacturing",1
+4900,41,6,0.14634146341463414,"Models, demonstrators, and product promoters",1
+4920,51,24,0.47058823529411764,Real estate brokers and sales agents,1
+4930,25,10,0.4,Sales engineers,1
+4940,12,4,0.3333333333333333,Telemarketers,1
+4950,12,4,0.3333333333333333,"Door-to-door sales workers, news and street vendors, and related workers",1
+5000,29,13,0.4482758620689655,First-line supervisors of office and administrative support workers,1
+5010,19,4,0.21052631578947367,"Switchboard operators, including answering service",1
+5020,16,0,0.0,Telephone operators,0
+5100,15,7,0.4666666666666667,Bill and account collectors,1
+5110,30,7,0.23333333333333334,Billing and posting clerks,1
+5120,30,10,0.3333333333333333,"Bookkeeping, accounting, and auditing clerks",1
+5130,17,2,0.11764705882352941,Gaming cage workers,0
+5140,19,4,0.21052631578947367,Payroll and timekeeping clerks,1
+5150,19,4,0.21052631578947367,Procurement clerks,1
+5160,28,2,0.07142857142857142,Tellers,0
+5200,10,2,0.2,Brokerage clerks,1
+5210,21,7,0.3333333333333333,Correspondence clerks,1
+5220,67,18,0.26865671641791045,"Court, municipal, and license clerks",1
+5230,13,4,0.3076923076923077,"Credit authorizers, checkers, and clerks",1
+5240,28,13,0.4642857142857143,Customer service representatives,1
+5250,17,6,0.35294117647058826,"Eligibility interviewers, government programs",1
+5260,19,4,0.21052631578947367,File clerks,1
+5300,20,4,0.2,"Hotel, motel, and resort desk clerks",1
+5310,16,7,0.4375,"Interviewers, except eligibility and loan",1
+5320,32,4,0.125,"Library assistants, clerical",0
+5330,18,4,0.2222222222222222,Loan interviewers and clerks,1
+5340,15,1,0.06666666666666667,New accounts clerks,0
+5350,19,4,0.21052631578947367,Order clerks,1
+5360,18,8,0.4444444444444444,"Human resources assistants, except payroll and timekeeping",1
+5400,19,9,0.47368421052631576,Receptionists and information clerks,1
+5410,21,6,0.2857142857142857,Reservation and transportation ticket agents and travel clerks,1
+5500,55,11,0.2,Cargo and freight agents,1
+5510,16,1,0.0625,Couriers and messengers,0
+5520,31,3,0.0967741935483871,Dispatchers,0
+5530,12,0,0.0,"Meter readers, utilities",0
+5540,20,1,0.05,Postal service clerks,0
+5550,21,0,0.0,Postal service mail carriers,0
+5560,19,0,0.0,"Postal service mail sorters, processors, and processing machine operators",0
+5600,17,5,0.29411764705882354,"Production, planning, and expediting clerks",1
+5610,11,3,0.2727272727272727,"Shipping, receiving, and traffic clerks",1
+5620,50,5,0.1,Stock clerks and order fillers,0
+5630,22,4,0.18181818181818182,"Weighers, measurers, checkers, and samplers, recordkeeping",1
+5700,83,23,0.27710843373493976,Secretaries and administrative assistants,1
+5800,15,6,0.4,Computer operators,1
+5810,9,3,0.3333333333333333,Data entry keyers,1
+5820,19,8,0.42105263157894735,Word processors and typists,1
+5830,18,9,0.5,Desktop publishers,1
+5840,27,16,0.5925925925925926,Insurance claims and policy processing clerks,1
+5850,29,2,0.06896551724137931,"Mail clerks and mail machine operators, except postal service",0
+5860,21,9,0.42857142857142855,"Office clerks, general",1
+5900,18,1,0.05555555555555555,"Office machine operators, except computer",0
+5910,8,3,0.375,Proofreaders and copy markers,1
+5920,33,18,0.5454545454545454,Statistical assistants,1
+6005,72,2,0.027777777777777776,"First-line supervisors of farming, fishing, and forestry workers",0
+6010,22,3,0.13636363636363635,Agricultural inspectors,1
+6020,21,1,0.047619047619047616,Animal breeders,0
+6040,6,0,0.0,"Graders and sorters, agricultural products",0
+6050,77,2,0.025974025974025976,Miscellaneous agricultural workers,0
+6100,30,0,0.0,Fishers and related fishing workers,0
+6110,22,0,0.0,Hunters and trappers,0
+6120,21,0,0.0,Forest and conservation workers,0
+6130,40,0,0.0,Logging workers,0
+6200,30,6,0.2,First-line supervisors of construction trades and extraction workers,1
+6210,17,0,0.0,Boilermakers,0
+6220,31,0,0.0,"Brickmasons, blockmasons, and stonemasons",0
+6230,37,2,0.05405405405405406,Carpenters,0
+6240,61,2,0.03278688524590164,"Carpet, floor, and tile installers and finishers",0
+6250,52,2,0.038461538461538464,"Cement masons, concrete finishers, and terrazzo workers",0
+6260,33,0,0.0,Construction laborers,0
+6300,20,0,0.0,"Paving, surfacing, and tamping equipment operators",0
+6310,5,0,0.0,Pile-driver operators,0
+6320,29,1,0.034482758620689655,Operating engineers and other construction equipment operators,0
+6330,42,3,0.07142857142857142,"Drywall installers, ceiling tile installers, and tapers",0
+6355,21,4,0.19047619047619047,Electricians,1
+6360,27,2,0.07407407407407407,Glaziers,0
+6400,23,0,0.0,Insulation workers,0
+6420,19,2,0.10526315789473684,"Painters, construction and maintenance",0
+6430,20,0,0.0,Paperhangers,0
+6440,57,7,0.12280701754385964,"Pipelayers, plumbers, pipefitters, and steamfitters",0
+6460,15,0,0.0,Plasterers and stucco masons,0
+6500,7,0,0.0,Reinforcing iron and rebar workers,0
+6515,28,0,0.0,Roofers,0
+6520,24,1,0.041666666666666664,Sheet metal workers,0
+6530,20,0,0.0,Structural iron and steel workers,0
+6540,26,9,0.34615384615384615,Solar photovoltaic installers,1
+6600,101,1,0.009900990099009901,"Helpers, construction trades",0
+6660,19,3,0.15789473684210525,Construction and building inspectors,1
+6700,20,0,0.0,Elevator installers and repairers,0
+6710,20,0,0.0,Fence erectors,0
+6720,21,1,0.047619047619047616,Hazardous materials removal workers,0
+6730,19,0,0.0,Highway maintenance workers,0
+6740,26,0,0.0,Rail-track laying and maintenance equipment operators,0
+6750,22,1,0.045454545454545456,Septic tank servicers and sewer pipe cleaners,0
+6765,51,1,0.0196078431372549,Miscellaneous construction and related workers,0
+6800,56,1,0.017857142857142856,"Derrick, rotary drill, and service unit operators, oil, gas, and mining",0
+6820,30,0,0.0,"Earth drillers, except oil and gas",0
+6830,29,0,0.0,"Explosives workers, ordnance handling experts, and blasters",0
+6840,33,0,0.0,Mining machine operators,0
+6910,9,0,0.0,"Roof bolters, mining",0
+6920,13,0,0.0,"Roustabouts, oil and gas",0
+6930,14,0,0.0,Helpers--extraction workers,0
+6940,9,0,0.0,Other extraction workers,0
+7000,22,5,0.22727272727272727,"First-line supervisors of mechanics, installers, and repairers",1
+7010,25,7,0.28,"Computer, automated teller, and office machine repairers",1
+7020,72,6,0.08333333333333333,Radio and telecommunications equipment installers and repairers,0
+7030,13,3,0.23076923076923078,Avionics technicians,1
+7040,39,4,0.10256410256410256,"Electric motor, power tool, and related repairers",0
+7050,15,1,0.06666666666666667,"Electrical and electronics installers and repairers, transportation equipment",0
+7100,36,5,0.1388888888888889,"Electrical and electronics repairers, industrial and utility",1
+7110,12,1,0.08333333333333333,"Electronic equipment installers and repairers, motor vehicles",0
+7120,11,5,0.45454545454545453,Electronic home entertainment equipment installers and repairers,1
+7130,16,4,0.25,Security and fire alarm systems installers,1
+7140,38,2,0.05263157894736842,Aircraft mechanics and service technicians,0
+7150,25,0,0.0,Automotive body and related repairers,0
+7160,18,0,0.0,Automotive glass installers and repairers,0
+7200,50,3,0.06,Automotive service technicians and mechanics,0
+7210,25,2,0.08,Bus and truck mechanics and diesel engine specialists,0
+7220,54,1,0.018518518518518517,Heavy vehicle and mobile equipment service technicians and mechanics,0
+7240,39,1,0.02564102564102564,Small engine mechanics,0
+7260,52,1,0.019230769230769232,"Miscellaneous vehicle and mobile equipment mechanics, installers, and repairers",0
+7300,64,2,0.03125,Control and valve installers and repairers,0
+7315,47,3,0.06382978723404255,"Heating, air conditioning, and refrigeration mechanics and installers",0
+7320,31,2,0.06451612903225806,Home appliance repairers,0
+7330,31,2,0.06451612903225806,Industrial and refractory machinery mechanics,0
+7340,30,4,0.13333333333333333,"Maintenance and repair workers, general",1
+7350,18,0,0.0,"Maintenance workers, machinery",0
+7360,23,1,0.043478260869565216,Millwrights,0
+7410,23,1,0.043478260869565216,Electrical power-line installers and repairers,0
+7420,20,1,0.05,Telecommunications line installers and repairers,0
+7430,87,8,0.09195402298850575,Precision instrument and equipment repairers,0
+7440,13,0,0.0,Wind turbine service technicians,0
+7510,19,0,0.0,"Coin, vending, and amusement machine servicers and repairers",0
+7520,25,1,0.04,Commercial divers,0
+7540,14,0,0.0,Locksmiths and safe repairers,0
+7550,14,0,0.0,Manufactured building and mobile home installers,0
+7560,13,0,0.0,Riggers,0
+7600,13,0,0.0,Signal and track switch repairers,0
+7610,16,2,0.125,"Helpers--installation, maintenance, and repair workers",0
+7630,38,1,0.02631578947368421,"Other installation, maintenance, and repair workers",0
+7700,19,1,0.05263157894736842,First-line supervisors of production and operating workers,0
+7710,30,3,0.1,"Aircraft structure, surfaces, rigging, and systems assemblers",0
+7720,42,3,0.07142857142857142,"Electrical, electronics, and electromechanical assemblers",0
+7730,12,2,0.16666666666666666,Engine and other machine assemblers,1
+7740,23,0,0.0,Structural metal fabricators and fitters,0
+7750,44,2,0.045454545454545456,Miscellaneous assemblers and fabricators,0
+7800,18,6,0.3333333333333333,Bakers,1
+7810,40,0,0.0,"Butchers and other meat, poultry, and fish processing workers",0
+7830,20,0,0.0,"Food and tobacco roasting, baking, and drying machine operators and tenders",0
+7840,25,5,0.2,Food batchmakers,1
+7850,17,1,0.058823529411764705,Food cooking machine operators and tenders,0
+7900,42,9,0.21428571428571427,Computer control programmers and operators,1
+7920,16,0,0.0,"Extruding and drawing machine setters, operators, and tenders, metal and plastic",0
+7930,13,0,0.0,"Forging machine setters, operators, and tenders, metal and plastic",0
+7940,19,0,0.0,"Rolling machine setters, operators, and tenders, metal and plastic",0
+7950,32,0,0.0,"Cutting, punching, and press machine setters, operators, and tenders, metal and plastic",0
+7960,17,1,0.058823529411764705,"Drilling and boring machine tool setters, operators, and tenders, metal and plastic",0
+8000,18,0,0.0,"Grinding, lapping, polishing, and buffing machine tool setters, operators, and tenders, metal and plastic",0
+8010,15,0,0.0,"Lathe and turning machine tool setters, operators, and tenders, metal and plastic",0
+8020,15,0,0.0,"Milling and planing machine setters, operators, and tenders, metal and plastic",0
+8030,29,3,0.10344827586206896,Machinists,0
+8040,31,0,0.0,"Metal furnace operators, tenders, pourers, and casters",0
+8060,28,1,0.03571428571428571,"Model makers and patternmakers, metal and plastic",0
+8100,46,1,0.021739130434782608,"Molders and molding machine setters, operators, and tenders, metal and plastic",0
+8120,20,1,0.05,"Multiple machine tool setters, operators, and tenders, metal and plastic",0
+8130,17,1,0.058823529411764705,Tool and die makers,0
+8140,93,1,0.010752688172043012,"Welding, soldering, and brazing workers",0
+8150,30,0,0.0,"Heat treating equipment setters, operators, and tenders, metal and plastic",0
+8160,14,1,0.07142857142857142,"Layout workers, metal and plastic",0
+8200,39,1,0.02564102564102564,"Plating and coating machine setters, operators, and tenders, metal and plastic",0
+8210,18,0,0.0,"Tool grinders, filers, and sharpeners",0
+8250,32,3,0.09375,Prepress technicians and workers,0
+8255,23,0,0.0,Printing press operators,0
+8256,26,0,0.0,Print binding and finishing workers,0
+8300,32,1,0.03125,Laundry and dry-cleaning workers,0
+8310,27,0,0.0,"Pressers, textile, garment, and related materials",0
+8320,26,0,0.0,Sewing machine operators,0
+8330,27,0,0.0,Shoe and leather workers and repairers,0
+8340,19,0,0.0,Shoe machine operators and tenders,0
+8350,35,2,0.05714285714285714,"Tailors, dressmakers, and sewers",0
+8360,24,3,0.125,Textile bleaching and dyeing machine operators and tenders,0
+8400,18,1,0.05555555555555555,"Textile cutting machine setters, operators, and tenders",0
+8410,20,1,0.05,"Textile knitting and weaving machine setters, operators, and tenders",0
+8420,24,0,0.0,"Textile winding, twisting, and drawing out machine setters, operators, and tenders",0
+8430,21,0,0.0,"Extruding and forming machine setters, operators, and tenders, synthetic and glass fibers",0
+8440,13,0,0.0,Fabric and apparel patternmakers,0
+8450,22,1,0.045454545454545456,Upholsterers,0
+8500,20,3,0.15,Cabinetmakers and bench carpenters,1
+8510,22,0,0.0,Furniture finishers,0
+8520,34,3,0.08823529411764706,"Model makers and patternmakers, wood",0
+8530,24,1,0.041666666666666664,"Sawing machine setters, operators, and tenders, wood",0
+8540,26,0,0.0,"Woodworking machine setters, operators, and tenders, except sawing",0
+8600,59,8,0.13559322033898305,"Power plant operators, distributors, and dispatchers",1
+8610,25,2,0.08,Stationary engineers and boiler operators,0
+8620,8,0,0.0,Water and wastewater treatment plant and system operators,0
+8630,135,10,0.07407407407407407,Miscellaneous plant and system operators,0
+8640,44,1,0.022727272727272728,"Chemical processing machine setters, operators, and tenders",0
+8650,61,1,0.01639344262295082,"Crushing, grinding, polishing, mixing, and blending workers",0
+8710,46,1,0.021739130434782608,Cutting workers,0
+8720,28,0,0.0,"Extruding, forming, pressing, and compacting machine setters, operators, and tenders",0
+8730,18,1,0.05555555555555555,"Furnace, kiln, oven, drier, and kettle operators and tenders",0
+8740,32,5,0.15625,"Inspectors, testers, sorters, samplers, and weighers",1
+8750,94,5,0.05319148936170213,Jewelers and precious stone and metal workers,0
+8760,50,3,0.06,"Medical, dental, and ophthalmic laboratory technicians",0
+8800,20,0,0.0,Packaging and filling machine operators and tenders,0
+8810,62,1,0.016129032258064516,Painting workers,0
+8830,36,1,0.027777777777777776,Photographic process workers and processing machine operators,0
+8840,24,0,0.0,Semiconductor processors,0
+8850,17,0,0.0,Adhesive bonding machine operators and tenders,0
+8860,11,1,0.09090909090909091,"Cleaning, washing, and metal pickling equipment operators and tenders",0
+8900,19,0,0.0,Cooling and freezing equipment operators and tenders,0
+8910,32,1,0.03125,Etchers and engravers,0
+8920,83,2,0.024096385542168676,"Molders, shapers, and casters, except metal and plastic",0
+8930,15,0,0.0,"Paper goods machine setters, operators, and tenders",0
+8940,22,0,0.0,Tire builders,0
+8950,34,2,0.058823529411764705,Helpers--production workers,0
+8965,18,0,0.0,"Production workers, all other",0
+9000,74,13,0.17567567567567569,Supervisors of transportation and material moving workers,1
+9030,52,3,0.057692307692307696,Aircraft pilots and flight engineers,0
+9040,47,5,0.10638297872340426,Air traffic controllers and airfield operations specialists,0
+9050,24,1,0.041666666666666664,Flight attendants,0
+9110,9,0,0.0,"Ambulance drivers and attendants, except emergency medical technicians",0
+9120,28,2,0.07142857142857142,Bus drivers,0
+9130,57,4,0.07017543859649122,Driver/sales workers and truck drivers,0
+9140,21,3,0.14285714285714285,Taxi drivers and chauffeurs,1
+9200,50,2,0.04,Locomotive engineers and operators,0
+9230,20,1,0.05,"Railroad brake, signal, and switch operators",0
+9240,22,0,0.0,Railroad conductors and yardmasters,0
+9260,12,1,0.08333333333333333,"Subway, streetcar, and other rail transportation workers",0
+9300,28,0,0.0,Sailors and marine oilers,0
+9310,70,1,0.014285714285714285,Ship and boat captains and operators,0
+9330,17,0,0.0,Ship engineers,0
+9340,20,0,0.0,Bridge and lock tenders,0
+9350,18,2,0.1111111111111111,Parking lot attendants,0
+9360,16,2,0.125,Automotive and watercraft service attendants,0
+9410,56,0,0.0,Transportation inspectors,0
+9415,14,2,0.14285714285714285,"Transportation attendants, except flight attendants",1
+9420,23,2,0.08695652173913043,Other transportation workers,0
+9500,23,3,0.13043478260869565,Conveyor operators and tenders,1
+9510,11,0,0.0,Crane and tower operators,0
+9520,37,3,0.08108108108108109,"Dredge, excavating, and loading machine operators",0
+9560,13,0,0.0,Hoist and winch operators,0
+9600,11,0,0.0,Industrial truck and tractor operators,0
+9610,21,1,0.047619047619047616,Cleaners of vehicles and equipment,0
+9620,21,1,0.047619047619047616,"Laborers and freight, stock, and material movers, hand",0
+9630,13,0,0.0,Machine feeders and offbearers,0
+9640,12,0,0.0,"Packers and packagers, hand",0
+9650,40,1,0.025,Pumping station operators,0
+9720,16,0,0.0,Refuse and recyclable material collectors,0
+9730,13,0,0.0,Mine shuttle car operators,0
+9740,19,0,0.0,"Tank car, truck, and ship loaders",0

@@ -1,0 +1,63 @@
+FROZEN NOTE, study 1727, "The (Short-Term) Effects of Large Language Models on Unemployment and Earnings" (Chen, Kane, Kozlowski, Kunievsky, Evans), arXiv 2509.15510v1.
+Written before any exposure value, panel value or estimate was computed. Clock (command date): Tue Dec 29 09:17:44 PST 2026
+
+1. MAIN NUMBER
+Figure 6 (p. 13): weighted mean of the occupation-level SDiD effects on real weekly earnings of treated occupations = 89.34 (January 2010 dollars), "Boot SE = 10.5". Text p. 12: "an average effect of approximately $89 per week".
+Match rule, in the brief's words: within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong variant or "no effect", it must round to the printed digits. Both conditions hold together. A number that rounds to the printed one but lies outside the 4 percent band is a miss.
+Reading for 89.34: printed with four digits; "no effect" (0) lies far outside the band; so the band decides: match if 85.77 <= ours <= 92.91 (positive).
+Level on a match: 7 (raw public data: CPS basic monthly records, the Economic Index files, Census code lists, CPI). On a miss: 5.
+Side numbers (a miss keeps the level, reported as a miss): Boot SE 10.5 (Figure 6); naive DiD "Above Median LLM Exposure X Post" on weekly earnings 95.653 (Table 2, p. 18).
+Gates (intermediate, reported): median exposure 0.125 (Figure A1, p. 15; band 4 percent and must round to 0.125); the six most exposed occupations of Table 1 (p. 15): Miscellaneous media and communication workers; Computer programmers; Writers and authors; Web developers; Software developers, applications and systems software; Information security analysts (compared as a set of names).
+Not rebuilt: Figure 5 (unemployment) and the appendix variants (augmentation, automation, continuous exposure).
+
+2. INPUTS
+a. CPS basic monthly, January 2010 to August 2025, Census Bureau API, one request per month:
+   https://api.census.gov/data/{YEAR}/cps/basic/{mon}?get=PTIO1OCD&PTERNWA=0:999999&key=KEY
+   PTIO1OCD = occupation code of the main job (2002 Census codes in 2010, 2010 Census codes 2011 to 2019, 2018 Census codes 2020 on; checked in the API metadata).
+   PTERNWA = weekly earnings recode, dollars with two decimals, defined only for wage and salary workers in months in sample 4 and 8 (the outgoing rotation groups); negative = no value (dropped by the range).
+   Size check before the pull: one month about 0.27 MB, total estimate about 47 MB (under the 100 MB cap). Same item as IPUMS EARNWEEK.
+   Seen before freezing (size test only): June 2024 has values above 2884.61 (max 10772.83) and none exactly at 2884.61; January 2010 and January 2015 have 353 and 407 values at 2884.61.
+b. Exposure: Handa et al. (2025), Anthropic Economic Index, Hugging Face dataset Anthropic/EconomicIndex, folder release_2025_02_10 (the release of the cited paper, arXiv 2503.04761), repository commit f2c8dc763ffb71835f6d1a05b76cd4e67351c2a9:
+   onet_task_mappings.csv (sha256 8de89c99...676e), onet_task_statements.csv (sha256 82e4c418...97ec; O*NET-SOC 2010 taxonomy).
+c. Census Bureau, "2010 Occupation Code List" with "Census Occupation Code Crosswalk from 2002 to 2010" (2010-occ-codes-with-crosswalk-from-2002-2011.xls, sha256 ebf7e6f3...2cc6), copy of the www2.census.gov file already fetched for study 281.
+   Census Bureau, "2018 Census Occupation Code List" and "Census Occupation Code Crosswalk from 2010 to 2018" (2018-occupation-code-list-and-crosswalk.xlsx, 26 September 2019, sha256 fca2818d...f7f), copy fetched for study 123.
+   The paper's footnote 1 points to https://www.bls.gov/cps/cenocc2010.htm (refuses the script); the Census Bureau list holds the same 2010 Census codes with their SOC 2010 codes.
+d. Price index: CPI-U, all items, US city average, NOT seasonally adjusted, index 1982-84 = 100, monthly (FRED series CPIAUCNS), release (ALFRED vintage) of 19 September 2025, the last before the paper's date; sha256 ff94daac...044f.
+   Units: index points; rebased so that January 2010 (216.687) = 1. Why this index: the paper says only "January 2010 dollars"; CPI-U is the usual deflator for CPS earnings, and the not seasonally adjusted series is never revised, so the vintage cannot matter; monthly to match monthly cells.
+
+3. CHOICES THE PAPER LEAVES OPEN (option chosen and why)
+C1 Exposure release: February 2025 release (above). Why: it is the data of the cited paper. A later release is only a diagnostic after the result.
+C2 Task match: a task "has any associated prompt" when its text, stripped and lower-cased, equals a task_name in onet_task_mappings.csv with pct > 0 (the file lists tasks in lower case).
+C3 Tasks of an occupation: every row of onet_task_statements.csv (Core, Supplemental and blank types), unique (O*NET-SOC code, Task ID) within a Census code. Why: "the share of its O*NET tasks" with no type named.
+C4 O*NET-SOC 2010 code -> SOC 2010 (first 7 characters) -> Census 2010 code from the Census list's SOC column: an exact SOC match first; an "X" stands for any digit; trailing zeros mark a group (11-2020 covers 11-202x); the most specific match wins. Military codes (98xx) left out.
+C5 CPS codes to Census 2010 codes: 2011 to 2019 as published. 2020 to 2025: each 2018 Census code takes the 2010 Census code it is paired with in the 2010-to-2018 crosswalk sheet; when it is paired with several, the one in the most rows of the sheet, ties to the lowest code. 2010 (2002 codes): the same rule on the 2002-to-2010 sheet. A code paired with none is dropped and counted.
+C6 Median: over all Census 2010 codes that have an exposure value; treated = exposure strictly above the median ("above the median", p. 7). Why: Figure A1 is the distribution of exposure over occupations, before any earnings data.
+C7 Earnings: every record with PTERNWA >= 0 (zeros kept), deflated by the CPI-U of the survey month to January 2010 dollars. No age or worker restriction beyond the item's universe (none is stated).
+C8 Top code: values used as published on both sides of April 2024; no adjustment. Why: the paper states the change (p. 5) and describes no correction. A capped version (values above 2884.61 set to 2884.61 deflated the same way) is a diagnostic after the result only.
+C9 Cell: unweighted mean of real weekly earnings of the records of an occupation in a month; n = number of records; no minimum cell size (none stated). CPS weights not used (p. 5).
+C10 Treatment date: post = December 2022 to August 2025 (33 months); pre = January 2010 to November 2022 (155 months). Why: ChatGPT was released on 30 November 2022 and the CPS reference week is the week that holds the 12th, so November 2022 answers predate the release; p. 10 describes changes "Between December 2022 and August 2025".
+C11 Estimator: one SDiD per treated occupation, R package synthdid 0.0.9 (Arkhangelsky et al. 2021, the cited estimator), synthdid_estimate with its defaults (regularized unit weights with intercept; time weights). Panel of a treated occupation: the months in which it has at least one record; donors: control occupations with at least one record in every one of those months (p. 9-10: "control units that form a balanced panel with it"). An occupation with no pre month or no post month, or fewer than 2 donors, gets no estimate (counted).
+C12 Weighted mean: weights = the treated occupation's number of earnings records over the months of its panel (p. 5: "weights ... based on the number of observations").
+C13 Bootstrap: 1,000 resamples of the treated occupations (estimate with its weight), with replacement, standard deviation of the weighted mean; seed 1727. Why: the paper names only "a bootstrap procedure with 1,000 repetitions"; re-estimating every SDiD 1,000 times is beyond two cores. The full 1,000 repetitions are kept.
+C14 Table 2 side check: OLS of the occupation-month mean on the treatment indicator with occupation and year-by-month fixed effects, all occupation-months with a record, weights = cell n, standard errors clustered by occupation.
+
+4. TESTS THAT MUST FAIL WHEN AN ERROR IS PLANTED (test/run_tests.py, made-up numbers only)
+T1 SDiD wrapper returns the planted effect on a made-up panel with a constant effect; a planted error that shifts the post window by one month must fail.
+T2 Deflator: January 2010 factor = 1; a planted base of August 2025 must fail.
+T3 Median split strict: made-up exposure with ties at the median; a planted ">=" must fail.
+T4 Weighted mean: made-up estimates and counts; a planted unweighted mean must fail.
+T5 Code chain: SOC 27-3043 -> 2850, 15-1132 -> 1020 (via 15-113X), 11-2021 -> 0050 (via 11-2020); a planted exact-only rule must fail.
+T6 Balanced donors: a control missing one month of the treated panel is excluded; a planted rule that keeps it must fail.
+
+5. ALREADY SEEN OF THE RESULT: nothing (no exposure value, no panel mean, no estimate). Seen: API sizes and top-code values listed in 2a.
+
+ADDED Tue Dec 29 09:19:23 PST 2026: T1's planted window shift is one month EARLY (2022-11): with a constant made-up effect a late shift leaves the estimate unchanged, so it cannot fail. Written before any real result.
+
+ADDED Tue Dec 29 09:23:33 PST 2026, AFTER THE FIRST RUN (result seen: weighted mean 70.36, boot SE 13.87, median exposure 0.125, Table 2 side 76.62, 215 estimates):
+the code read the two Census crosswalk sheets wrongly. The sheets name a code once and leave its cell blank on the following rows for the same code
+(for example 2010 code 1020 on one row, then 2018 codes 1021 and 1022 on rows with a blank 2010 cell). The first run dropped those rows, so 131,816
+records (5.5 percent; among them all software developers from 2020 on) had no 2010 code. Fix, in the words of C5 ('the 2010 code it is paired with in
+the sheet'): a blank code cell on a row whose other side holds a code is the code above; rows with no code on either side are titles. No frozen choice
+changes. The first run's outputs are kept in log/run1-out-sheet-bug/.
+
+ADDED Tue Dec 29 10:28:08 PST 2026, SECOND CHECK (another agent): the corrected reader of the dated line above still paired the head of a split (a code with no code on the other side, followed by rows that hold its new codes) with the new code of the row above. In the 2002-to-2010 sheet six 2002 codes went to a wrong 2010 code (1000 to 0950, 0130 to 0120, 0620 to 0600, 0730 to 0726, 1960 to 1940, 3650 to 3640), so January to December 2010 records of those codes were misplaced; the 2018 map was not affected (ties went to the right code). Fix, in the words of C5: the head of a split is not paired with the code above; its codes are on the rows below. No frozen choice changes. Before: 79.72 (boot SE 16.90), Table 2 side 85.43; after: 80.10 (16.86), 85.67. Outputs before the fix kept in log/run2-out-split-head-bug/.

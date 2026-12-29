@@ -1,0 +1,15 @@
+id	choice	option used	place in the paper	why
+C1	release of the exposure data	Anthropic Economic Index, release of 10 February 2025	p. 5, Handa et al. [2025]	data of the cited paper (arXiv 2503.04761)
+C2	task "has any associated prompt"	task text (lower case) listed with pct > 0 in onet_task_mappings.csv	p. 5	literal reading
+C3	tasks of an occupation	all task statements (core, supplemental, blank type)	p. 5, "share of its O*NET tasks"	no type named
+C4	O*NET-SOC to Census 2010 codes	SOC 2010 (first 7 characters) to Census 2010 code by the Census list's SOC column; most specific match	p. 5 and footnote 1	the footnote's BLS page refuses scripts; the Census list holds the same codes
+C5	CPS codes of 2010 (2002 codes) and 2020 on (2018 codes) to Census 2010 codes	Census crosswalk sheets; one 2010 code per code: most rows, ties to the lowest	p. 4-5, "Census Bureau's 2010 occupation codes"	the paper does not say how codes of other vintages were handled
+C6	median and treated set	median over all Census 2010 codes with exposure; treated strictly above	p. 6-7, Figure A1	"above the median"
+C7	earnings records and price index	PTERNWA >= 0, all ages; CPI-U NSA, January 2010 = 1, ALFRED vintage 19 September 2025	p. 5, "January 2010 dollars"	index not stated; NSA series is never revised
+C8	top code after April 2024	values as published, no adjustment	p. 5	the change is stated, no correction described
+C9	cell mean	unweighted mean by occupation and month; no minimum cell size	p. 5	stated; minimum not stated
+C10	first treated month	December 2022	p. 6, T0 "end of November 2022"; p. 10	release on 30 November; CPS reference week holds the 12th
+C11	estimator and donor pool	R synthdid 0.0.9 defaults, one treated occupation at a time; donors with a record in every month of the treated occupation's panel	p. 8-10	cited estimator; "balanced panel with it"
+C12	weights of the average	records of the treated occupation over its panel	p. 5	"based on the number of observations"
+C13	bootstrap	1,000 resamples of treated occupations' estimates, seed 1727	Figure 6 note	procedure not described
+C14	Table 2 side check	OLS with occupation and year-by-month effects, weights = cell records, clustered by occupation	p. 11, Table 2	weights not stated for this table

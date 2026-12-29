@@ -1,0 +1,5 @@
+Figure 6 weighted mean (main)	paper 89.34	ours 79.7237	-10.8%	FAILED
+Figure 6 Boot SE (side)	paper 10.5	ours 16.9002	+61.0%	FAILED
+Table 2 naive DiD, earnings (side)	paper 95.653	ours 85.4289	-10.7%	FAILED
+Figure A1 median exposure (gate)	paper 0.125	ours 0.1250	+0.0%	PASSED
+Table 1 six most exposed (gate)	paper ['Computer programmers', 'Information security analysts', 'Miscellaneous media and communication workers', 'Software developers, applications and systems software', 'Web developers', 'Writers and authors']	ours ['Computer programmers', 'Management analysts', 'Market research analysts and marketing specialists', 'Mathematicians', 'Postsecondary teachers', 'Writers and authors']	shared 2 of 6	FAILED

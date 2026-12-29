@@ -1,0 +1,114 @@
+{
+ "settings": {
+  "exposure_release": "release_2025_02_10",
+  "prompt_threshold": "any",
+  "median_set": "all_codes_with_exposure",
+  "treated_rule": "strictly_above_median",
+  "price_base": "2010-01",
+  "topcode": "as_published",
+  "first_post_month": "2022-12",
+  "first_month": "2010-01",
+  "last_month": "2025-08",
+  "unit_weights": "records_in_panel",
+  "bootstrap_reps": 1000,
+  "bootstrap_seed": 1727
+ },
+ "exposure": {
+  "median": 0.125,
+  "codes": 516,
+  "treated": 255,
+  "share_zero": 0.20348837209302326,
+  "tasks_in_statements": 19530,
+  "task_texts_with_prompt_in_mappings": 3514,
+  "task_texts_matched": 3513,
+  "soc2010_codes": 775,
+  "soc2010_unmatched": [],
+  "census_codes_with_exposure": 516,
+  "census_codes_in_list": 536
+ },
+ "top10_exposure": [
+  [
+   "1210",
+   "Mathematicians",
+   0.8181818181818182,
+   11
+  ],
+  [
+   "1010",
+   "Computer programmers",
+   0.8,
+   15
+  ],
+  [
+   "0735",
+   "Market research analysts and marketing specialists",
+   0.7692307692307693,
+   13
+  ],
+  [
+   "2200",
+   "Postsecondary teachers",
+   0.7668997668997669,
+   858
+  ],
+  [
+   "2850",
+   "Writers and authors",
+   0.75,
+   28
+  ],
+  [
+   "0710",
+   "Management analysts",
+   0.7272727272727273,
+   11
+  ],
+  [
+   "1220",
+   "Operations research analysts",
+   0.7142857142857143,
+   14
+  ],
+  [
+   "1020",
+   "Software developers, applications and systems software",
+   0.6764705882352942,
+   34
+  ],
+  [
+   "1060",
+   "Database administrators",
+   0.6666666666666666,
+   18
+  ],
+  [
+   "2825",
+   "Public relations specialists",
+   0.6666666666666666,
+   18
+  ]
+ ],
+ "panel": {
+  "records": 2375628,
+  "dropped_no_code_map": 0,
+  "dropped_codes": {},
+  "months": 188,
+  "occupations": 532,
+  "cells": 83724,
+  "codes_with_exposure_in_panel": 513
+ },
+ "sdid": {
+  "treated_codes": 255,
+  "treated_in_panel": 253,
+  "with_estimate": 237,
+  "weighted_mean": 80.10285917822718,
+  "boot_se": 16.863837503768945,
+  "unweighted_mean": 68.35577232071894,
+  "median_unit_estimate": 27.7912834003367,
+  "share_positive": 0.679324894514768
+ },
+ "twfe_table2": {
+  "beta": 85.6739598799801,
+  "se_clustered": 18.193769520101412
+ }
+}

@@ -1,0 +1,11 @@
+T1 SDiD returns planted effect     correct=True  planted error caught=True
+T6 control with a gap excluded     correct=True  planted error caught=True
+T2 deflator base January 2010      correct=True  planted error caught=True
+T3 strictly above the median       correct=True  planted error caught=True
+T4 weighted by records             correct=True  planted error caught=True
+T5 SOC to Census 2010 chain        correct=True  planted error caught=True
+C5 most rows, ties lowest          correct=True  planted error caught=True
+C5b continuation rows read         correct=True  planted error caught=True
+C5c head of a split not paired above correct=True  planted error caught=True
+T7 code vintage by year            correct=True  planted error caught=True
+ALL PASSED

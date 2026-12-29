@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+venv/
+improved/inputs/cps/
+improved/inputs/aei/
+improved/inputs/xwalk/
+improved/inputs/cpi/
+improved/out/panel_occ_month.csv
+**/panel_occ_month.csv

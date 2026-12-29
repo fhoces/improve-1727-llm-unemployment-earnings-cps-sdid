@@ -1,0 +1,14 @@
+{
+  "exposure_release": {"value": "release_2025_02_10", "paper": "p. 5, Handa et al. [2025]; frozen C1"},
+  "prompt_threshold": {"value": "any", "paper": "p. 5, 'share of its O*NET tasks that have any associated prompts'; C2"},
+  "median_set": {"value": "all_codes_with_exposure", "paper": "p. 6-7 and Figure A1; C6"},
+  "treated_rule": {"value": "strictly_above_median", "paper": "p. 7, 'exposure above the median'; C6"},
+  "price_base": {"value": "2010-01", "paper": "p. 5, 'January 2010 dollars'; C7"},
+  "topcode": {"value": "as_published", "paper": "p. 5, top-code change of April 2024 stated, no correction described; C8"},
+  "first_post_month": {"value": "2022-12", "paper": "p. 6, T0 'end of November 2022'; C10"},
+  "first_month": {"value": "2010-01", "paper": "p. 5, 'January 2010 through August 2025'"},
+  "last_month": {"value": "2025-08", "paper": "p. 5"},
+  "unit_weights": {"value": "records_in_panel", "paper": "p. 5, 'weights ... based on the number of observations'; C12"},
+  "bootstrap_reps": {"value": 1000, "paper": "Figure 6 note, '1,000 repetitions'; C13"},
+  "bootstrap_seed": {"value": 1727, "paper": "not stated; C13"}
+}
