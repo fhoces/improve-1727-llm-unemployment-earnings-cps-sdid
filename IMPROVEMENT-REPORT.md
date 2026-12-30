@@ -5,14 +5,14 @@
 | Study | The (Short-Term) Effects of Large Language Models on Unemployment and Earnings |
 | Authors | Danqing Chen, Carina Kane, Austin Kozlowski, Nadav Kunievsky and James A. Evans, 2025 |
 | Version used | arXiv 2509.15510, version 1 (19 September 2025), https://arxiv.org/abs/2509.15510 |
-| Census score before | 3 of 7: method described in detail (sources, exposure measure and estimator stated step by step); no code or data published by the authors |
-| Census score after | 5 of 7: the chain runs from public raw files and the main number misses; mark "main number missed by 10 percent" |
+| Census score before | 2 of 6: method described in detail (sources, exposure measure and estimator stated step by step); no code or data published by the authors |
+| Census score after | 4 of 6: the chain runs from public raw files and the main number misses; mark "main number missed by 10 percent" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus, under the census project's improvement protocol |
 | Cost | 7.65 dollars at API list prices: 4.12 for the searches, the code and its checks and 3.53 for the second check and this repository |
 
 ## 1. Summary
-The authors published no code and no data, so their estimate of the effect of language models on weekly earnings could not be run. This improvement rebuilds the whole chain from public raw files: the monthly Current Population Survey records from the Census Bureau, the public task data of the Anthropic Economic Index, the Census Bureau's occupation code lists and the consumer price index. It gives an average effect of 80.10 dollars a week (January 2010 dollars) against the 89.34 printed in Figure 6, a miss of 10 percent, so the new score is 5.
+The authors published no code and no data, so their estimate of the effect of language models on weekly earnings could not be run. This improvement rebuilds the whole chain from public raw files: the monthly Current Population Survey records from the Census Bureau, the public task data of the Anthropic Economic Index, the Census Bureau's occupation code lists and the consumer price index. It gives an average effect of 80.10 dollars a week (January 2010 dollars) against the 89.34 printed in Figure 6, a miss of 10 percent, so the new score is 4.
 
 ## 2. What the authors published
 The paper only. Searched on 29 December 2026: the arXiv page (version 1 only, no code or data link), GitHub repository search (no result), DataCite by title (no result). The census project's earlier search (25 December 2026) found no deposit on arXiv, GitHub, Zenodo, Hugging Face, the authors' pages or the Knowledge Lab pages; OSF and Harvard Dataverse refused the script and openICPSR returned an error.
