@@ -75,3 +75,7 @@ From the folder `improved/`. Python 3.11 with pandas, numpy, xlrd and openpyxl; 
 - `out/`: checks.txt, choices.tsv, diagnostics.txt, results.json, the estimate of each treated occupation (sdid_by_occupation.csv), the exposure of each occupation (exposure_by_census2010.csv) and the treated set (groups.csv).
 - `inputs/SOURCES.tsv`: every input file with its address, date and sha256.
 - `log/frozen.txt`: the note written before any result, with dated lines added after it; `log/tests.txt`: the output of the tests.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change.
